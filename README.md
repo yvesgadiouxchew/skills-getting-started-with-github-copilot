@@ -1,3 +1,7 @@
+# CI: build status
+
+[![CI](https://github.com/yvesgadiouxchew/skills-getting-started-with-github-copilot/actions/workflows/ci.yml/badge.svg?branch=accelerate-with-copilot)](https://github.com/yvesgadiouxchew/skills-getting-started-with-github-copilot/actions/workflows/ci.yml)
+
 # Getting Started with GitHub Copilot
 
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
